@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.62](https://github.com/cloudquery/plugin-sdk-python/compare/v0.1.61...v0.1.62) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** Update ghcr.io/astral-sh/uv Docker tag to v0.13.10 ([#440](https://github.com/cloudquery/plugin-sdk-python/issues/440)) ([8b66c6d](https://github.com/cloudquery/plugin-sdk-python/commit/8b66c6d382f25fa01ad56378e1850451333b0545))
+* Pass plain values to Arrow for list columns ([#438](https://github.com/cloudquery/plugin-sdk-python/issues/438)) ([b7b610e](https://github.com/cloudquery/plugin-sdk-python/commit/b7b610edde5fadc38ed87f7b4762cc9f614edb64))
+
 ## [0.1.61](https://github.com/cloudquery/plugin-sdk-python/compare/v0.1.60...v0.1.61) (2026-11-03)
 
 
