@@ -1,7 +1,7 @@
 from .table import Table
 from typing import Any
 import pyarrow as pa
-from cloudquery.sdk.scalar import ScalarFactory
+from cloudquery.sdk.scalar import List, Scalar, ScalarFactory
 
 
 class Resource:
@@ -21,9 +21,19 @@ class Resource:
         self._data[index_column].set(value)
 
     def to_list_of_arr(self):
-        return [[self._data[i].value] for i, _ in enumerate(self._table.columns)]
+        return [
+            [_arrow_value(self._data[i])] for i, _ in enumerate(self._table.columns)
+        ]
 
     def to_arrow_record(self):
         return pa.record_batch(
             self.to_list_of_arr(), schema=self._table.to_arrow_schema()
         )
+
+
+def _arrow_value(scalar: Scalar):
+    if not isinstance(scalar, List):
+        return scalar.value
+    if not scalar.is_valid:
+        return None
+    return [_arrow_value(item) for item in scalar.value]
