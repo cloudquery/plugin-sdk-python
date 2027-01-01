@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.62](https://github.com/cloudquery/plugin-sdk-python/compare/v0.1.61...v0.1.62) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency pyarrow to v26.0.1 [SECURITY] ([#442](https://github.com/cloudquery/plugin-sdk-python/issues/442)) ([8c3a1b3](https://github.com/cloudquery/plugin-sdk-python/commit/8c3a1b34021b5b8a133adbb04bfee37b301fa098))
+* **deps:** Update ghcr.io/astral-sh/uv Docker tag to v0.13.10 ([#440](https://github.com/cloudquery/plugin-sdk-python/issues/440)) ([8b66c6d](https://github.com/cloudquery/plugin-sdk-python/commit/8b66c6d382f25fa01ad56378e1850451333b0545))
+* **deps:** Update ghcr.io/astral-sh/uv Docker tag to v0.14.0 ([#444](https://github.com/cloudquery/plugin-sdk-python/issues/444)) ([8bbbbdf](https://github.com/cloudquery/plugin-sdk-python/commit/8bbbbdf30ca04e14e20c01d5fa84ff3065b465a9))
+* Pass plain values to Arrow for list columns ([#438](https://github.com/cloudquery/plugin-sdk-python/issues/438)) ([b7b610e](https://github.com/cloudquery/plugin-sdk-python/commit/b7b610edde5fadc38ed87f7b4762cc9f614edb64))
+
 ## [0.1.61](https://github.com/cloudquery/plugin-sdk-python/compare/v0.1.60...v0.1.61) (2026-11-03)
 
 
